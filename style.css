@@ -23,11 +23,14 @@ header, footer {
 
 main {
   flex: 1;
-  padding: 1rem;
+  max-width: 600px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 0 1rem;
 }
 
 .task-input {
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 #taskForm {
@@ -37,12 +40,44 @@ main {
 
 #taskInput {
   flex: 1;
-  padding: 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
 }
 
 button {
-  padding: 0.5rem 1rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 4px;
   cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.complete-btn {
+  background: #28a745;
+}
+
+.complete-btn:hover {
+  background: #218838;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+.delete-btn:hover {
+  background: #c82333;
 }
 
 .task-list ul {
@@ -57,9 +92,10 @@ button {
   justify-content: space-between;
   align-items: center;
   border: 1px solid #ddd;
+  border-radius: 4px;
 }
 
-.task-list li.completed {
+.task-list li.completed span {
   text-decoration: line-through;
   color: #888;
 }
